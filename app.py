@@ -67,7 +67,10 @@ with col2:
         )
 
 sheet_names = [
-    "Referee Summary",
+   "Referee Summary",
+    "Team Totals",
+    "Player Totals",
+    "Player Penalties",
     "Infraction Breakdown",
     "Team Splits",
     "Home vs Away Splits",
